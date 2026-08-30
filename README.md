@@ -334,7 +334,5 @@ Execute all cells sequentially.
 ## Author
 
 Shreya Shree
-
 B.E. in Artificial Intelligence and Machine Learning
-
 Rabindranath Tagore University, Bhopal 
